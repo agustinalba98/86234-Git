@@ -23,3 +23,9 @@ header, footer {
     padding: 10px;
     text-align: center;
 }
+
+section {
+    height: 200px;
+    background-color: grey;
+    color: white;
+}
